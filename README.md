@@ -1,4 +1,4 @@
-# CATS - Control Acceptance Testing Suite
+# Control Acceptance Testing Suite (CATS)
 
 [![PyPI](https://img.shields.io/pypi/v/aws-cats)](https://pypi.org/project/aws-cats/)
 [![Python](https://img.shields.io/pypi/pyversions/aws-cats)](https://pypi.org/project/aws-cats/)
